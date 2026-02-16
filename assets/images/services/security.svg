@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#1a1a1a"/>
+      <path d="M 200 80 L 400 80 L 400 200 Q 300 280 300 280 Q 200 200 200 200 Z" fill="#D3B327"/>
+      <circle cx="300" cy="160" r="20" fill="#1a1a1a"/>
+      <line x1="300" y1="140" x2="300" y2="180" stroke="#1a1a1a" stroke-width="3"/>
+      <line x1="280" y1="160" x2="320" y2="160" stroke="#1a1a1a" stroke-width="3"/>
+      <text x="300" y="360" font-size="32" font-weight="bold" text-anchor="middle" fill="#D3B327">Sécurité</text>
+    </svg>

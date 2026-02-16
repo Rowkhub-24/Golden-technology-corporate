@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#0066cc"/>
+      <rect x="70" y="80" width="130" height="220" rx="5" fill="#D3B327"/>
+      <rect x="220" y="80" width="130" height="220" rx="5" fill="#ffc107"/>
+      <rect x="370" y="80" width="130" height="220" rx="5" fill="#28a745"/>
+      <circle cx="135" cy="190" r="20" fill="#ffffff"/>
+      <circle cx="285" cy="190" r="20" fill="#ffffff"/>
+      <circle cx="435" cy="190" r="20" fill="#ffffff"/>
+      <polygon points="130,180 130,200 145,190" fill="#D3B327"/>
+      <polygon points="280,180 280,200 295,190" fill="#ffc107"/>
+      <polygon points="430,180 430,200 445,190" fill="#28a745"/>
+      <text x="300" y="360" font-size="28" font-weight="bold" text-anchor="middle" fill="#ffffff">Highlights</text>
+    </svg>

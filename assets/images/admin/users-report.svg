@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#ffc107"/>
+      <g transform="translate(100, 100)">
+        <rect width="400" height="200" rx="10" fill="#ffffff"/>
+        <circle cx="60" cy="60" r="30" fill="#D3B327"/>
+        <circle cx="150" cy="60" r="30" fill="#0066cc"/>
+        <circle cx="240" cy="60" r="30" fill="#28a745"/>
+        <circle cx="330" cy="60" r="30" fill="#ffc107"/>
+        <line x1="30" y1="120" x2="370" y2="120" stroke="#1a1a1a" stroke-width="2"/>
+        <rect x="30" y="130" width="340" height="50" fill="#F5DB68" opacity="0.5"/>
+      </g>
+      <text x="300" y="360" font-size="28" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Analyse</text>
+    </svg>

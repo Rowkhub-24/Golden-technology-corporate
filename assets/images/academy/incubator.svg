@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#0066cc"/>
+      <g transform="translate(300, 200)">
+        <polygon points="0,-100 86,-50 53,80 -53,80 -86,-50" fill="#D3B327"/>
+        <circle cx="0" cy="-30" r="25" fill="#ffffff"/>
+      </g>
+      <text x="300" y="360" font-size="32" font-weight="bold" text-anchor="middle" fill="#ffffff">Incubateur</text>
+    </svg>

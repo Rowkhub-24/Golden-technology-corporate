@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#F5DB68"/>
+      <circle cx="150" cy="150" r="80" fill="#D3B327"/>
+      <circle cx="450" cy="150" r="80" fill="#D3B327"/>
+      <rect x="200" y="200" width="200" height="150" rx="10" fill="#D3B327"/>
+      <text x="300" y="300" font-size="40" font-weight="bold" text-anchor="middle" fill="#ffffff">Services</text>
+    </svg>

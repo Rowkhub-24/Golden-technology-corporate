@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#ffc107"/>
+      <rect x="100" y="100" width="400" height="200" rx="10" fill="#ffffff"/>
+      <line x1="120" y1="130" x2="480" y2="130" stroke="#D3B327" stroke-width="4"/>
+      <line x1="120" y1="170" x2="480" y2="170" stroke="#D3B327" stroke-width="4"/>
+      <line x1="120" y1="210" x2="480" y2="210" stroke="#D3B327" stroke-width="4"/>
+      <line x1="120" y1="250" x2="400" y2="250" stroke="#D3B327" stroke-width="4"/>
+      <path d="M 420 250 L 450 280 L 480 240 Z" fill="#D3B327"/>
+      <text x="300" y="360" font-size="28" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Modifier</text>
+    </svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#D3B327"/>
+      <rect x="80" y="100" width="440" height="200" rx="10" fill="#ffffff"/>
+      <circle cx="180" cy="180" r="40" fill="#0066cc"/>
+      <circle cx="300" cy="160" r="35" fill="#ffc107"/>
+      <circle cx="420" cy="190" r="40" fill="#28a745"/>
+      <line x1="180" y1="220" x2="420" y2="220" stroke="#1a1a1a" stroke-width="3"/>
+      <text x="300" y="360" font-size="28" font-weight="bold" text-anchor="middle" fill="#ffffff">Coulisses</text>
+    </svg>

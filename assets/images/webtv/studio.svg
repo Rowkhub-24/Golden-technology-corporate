@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#1a1a1a"/>
+      <rect x="100" y="80" width="400" height="220" rx="10" fill="#D3B327"/>
+      <circle cx="300" cy="190" r="70" fill="#1a1a1a"/>
+      <polygon points="270,160 270,220 330,190" fill="#ffffff"/>
+      <circle cx="500" cy="100" r="15" fill="#ffc107"/>
+      <text x="300" y="360" font-size="28" font-weight="bold" text-anchor="middle" fill="#D3B327">Studio</text>
+    </svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="400" fill="#0066cc"/>
+      <rect x="50" y="50" width="500" height="300" rx="15" fill="#ffffff" opacity="0.9"/>
+      <line x1="100" y1="120" x2="500" y2="120" stroke="#D3B327" stroke-width="4"/>
+      <line x1="100" y1="180" x2="500" y2="180" stroke="#D3B327" stroke-width="4"/>
+      <line x1="100" y1="240" x2="500" y2="240" stroke="#D3B327" stroke-width="4"/>
+      <line x1="100" y1="300" x2="500" y2="300" stroke="#D3B327" stroke-width="4"/>
+      <text x="300" y="360" font-size="32" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Formations</text>
+    </svg>

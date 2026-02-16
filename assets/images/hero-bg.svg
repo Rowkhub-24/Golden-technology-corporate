@@ -1,0 +1,42 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d6efd;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#232946;stop-opacity:0.85" />
+      <stop offset="100%" style="stop-color:#1a1f2e;stop-opacity:0.9" />
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Main gradient background -->
+  <rect width="1920" height="1080" fill="url(#grad1)"/>
+  
+  <!-- Grid pattern overlay -->
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  
+  <!-- Decorative circles (top-right) -->
+  <circle cx="1600" cy="150" r="250" fill="rgba(13,110,253,0.08)" filter="blur(40px)"/>
+  <circle cx="1650" cy="200" r="180" fill="rgba(219,167,28,0.06)" filter="blur(30px)"/>
+  
+  <!-- Decorative circles (bottom-left) -->
+  <circle cx="200" cy="950" r="280" fill="rgba(13,110,253,0.07)" filter="blur(45px)"/>
+  <circle cx="150" cy="900" r="200" fill="rgba(219,167,28,0.05)" filter="blur(35px)"/>
+  
+  <!-- Center accent element -->
+  <circle cx="960" cy="540" r="350" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="2" opacity="0.5"/>
+  <circle cx="960" cy="540" r="300" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Tech-inspired lines -->
+  <line x1="0" y1="0" x2="1920" y2="1080" stroke="rgba(219,167,28,0.04)" stroke-width="2"/>
+  <line x1="1920" y1="0" x2="0" y2="1080" stroke="rgba(13,110,253,0.04)" stroke-width="2"/>
+  
+  <!-- Grain texture overlay -->
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4" result="noise"/>
+    <feColorMatrix in="noise" type="saturate" values="0"/>
+    <feBlend in="SourceGraphic" in2="noise" mode="overlay"/>
+  </filter>
+  <rect width="1920" height="1080" fill="rgba(0,0,0,0.02)" opacity="0.3" filter="url(#noise)"/>
+</svg>
